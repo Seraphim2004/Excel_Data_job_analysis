@@ -116,8 +116,7 @@ It includes detailed information on:
 
     <img width="882" height="372" alt="med_sal_comparison" src="https://github.com/user-attachments/assets/4102ef6d-794f-451b-9491-c87be93801ca" />
 
-<img width="685" height="412" alt="Screenshot 2026-12-11 211243" src="https://github.com/user-attachments/assets/2462dd2e-763a-4565-b5a3-84667f9ff2ec" />
-#### **🤔 So What**
+### **🤔 So What**
 
 - These salary insights are important for planning and salary negotiations, helping professionals and companies align their offers with market standards while considering geographical variations.
 
