@@ -1,6 +1,7 @@
 # Excel Salary Dashboard
 
-![1_Salary_Dashboard.png](/0_Resources/Images/1_Salary_Dashboard_Final_Dashboard.gif)
+<img width="1851" height="716" alt="Project_1_dshbd_img" src="https://github.com/user-attachments/assets/5fdb5ef3-ae41-430d-9031-9a13fd8f140a" />
+
 
 ## Introduction
 
